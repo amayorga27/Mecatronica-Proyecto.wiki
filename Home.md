@@ -44,6 +44,8 @@ En cuanto a las piezas 3D que utilizaremos para fabricar nuestro robot, hemos pa
 - [ ] [Caparazón](models/Shell.stl)
 - [ ] (Opcional) Rueda loca trasera
 
+Hemos creado piezas pequeñas para probar que más tarde se incorporaran al robot completo, como por ejemplo una rueda loca con canica
+[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Rueda-cnica.png|alt=octocat]]
 ---
 ## PRIMEROS PASOS DE MONTAJE
 
