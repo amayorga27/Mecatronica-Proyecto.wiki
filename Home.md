@@ -51,7 +51,7 @@ Hemos creado piezas pequeñas para probar que más tarde se incorporaran al robo
 
 o un mejor soporte para la corona del servo.
 
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Soporte-servo.png|alt=octocat]]
+[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Rueda-canica.png|alt=octocat]]
 
 ---
 ## PRIMEROS PASOS DE MONTAJE
