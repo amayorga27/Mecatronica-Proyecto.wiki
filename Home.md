@@ -53,8 +53,10 @@ o un mejor soporte para la corona del servo.
 
 [[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Soporte-servo.png|alt=octocat]]
 
-FInalmente uniendo la rueda de la canica mejorada con la base del robot limpia para que quepan todos los componentes conseguimos la bse final:
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base-modificada.png|alt=octocat]]
+Finalmente uniendo la rueda de la canica mejorada con la base del robot limpia para que quepan todos los componentes conseguimos la bse final:
+
+[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_modificada.png|alt=octocat]]
+
 ---
 ## PRIMEROS PASOS DE MONTAJE
 
