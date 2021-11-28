@@ -46,7 +46,7 @@ En cuanto a las piezas 3D que utilizaremos para fabricar nuestro robot, hemos pa
 
 Hemos creado piezas pequeñas para probar que más tarde se incorporaran al robot completo, como por ejemplo una rueda loca con una canica
 
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Rueda-cnica.png|alt=octocat]]
+<img src="/Doc/images/Soporte-servo.png" alt="Generic version" width="400"></a>
 
 o un mejor soporte para la corona del servo.
 
