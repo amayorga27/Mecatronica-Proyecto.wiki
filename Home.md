@@ -62,6 +62,7 @@ Tras imprimir esta version nos encontramos con que la rueda loca no se mueve tan
 [[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_cortes.png|alt=octocat]]
 
 Obteniendo:
+
 [[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_final.png|alt=octocat]]
 
 
