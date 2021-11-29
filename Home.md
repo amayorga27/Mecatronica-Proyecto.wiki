@@ -57,7 +57,10 @@ Finalmente uniendo la rueda de la canica mejorada con la base del robot limpia p
 
 [[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_modificada.png|alt=octocat]]
 
+
 Tras imprimir esta version nos encontramos con que la rueda loca no se mueve tan bien como debería por la presion que ejerce la base, por lo que creamos una nueva version con dos cortes para hacer esta rueda más "flexible"
+[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_cortes.png|alt=octocat]]
+
 ---
 ## PRIMEROS PASOS DE MONTAJE
 
