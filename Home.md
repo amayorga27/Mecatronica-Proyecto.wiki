@@ -46,7 +46,7 @@ En cuanto a las piezas 3D que utilizaremos para fabricar nuestro robot, hemos pa
 
 Hemos creado piezas pequeñas para probar que más tarde se incorporaran al robot completo, como por ejemplo una rueda loca con una canica
 
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Rueda-canica.png|alt=octocat]]
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Rueda-canica.png)
 
 
 o un mejor soporte para la corona del servo.
@@ -57,15 +57,15 @@ o un mejor soporte para la corona del servo.
 
 Finalmente uniendo la rueda de la canica mejorada con la base del robot limpia para que quepan todos los componentes conseguimos la base final:
 
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_modificada.png|alt=octocat]]
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_modificada.png)
 
 
 Tras imprimir esta version nos encontramos con que la rueda loca no se mueve tan bien como debería por la presion que ejerce la base, por lo que creamos una nueva version con dos cortes para hacer esta rueda más "flexible"
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_cortes.png|alt=octocat]]
+![]https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_cortes.png)
 
 Obteniendo:
 
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_final.png|alt=octocat]]
+![]https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_final.png)
 
 
 ---
