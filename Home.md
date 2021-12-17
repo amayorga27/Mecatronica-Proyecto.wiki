@@ -1,4 +1,4 @@
-![AAAAAA](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Logo.jpeg)# Mecatronica-Proyecto
+# Mecatronica-Proyecto
 En este repositorio iremos desarrollando nuestro proyecto de la asignatura de Mecatrónica sobre la creación de un robot.
 El Robot que hemos decidido realizar para este proyecto lo hemos encontrado [aquí](https://www.instructables.com/Critter-3D-Printed-Crawling-Arduino-Robot/).
 Este es un proyecto basado en arduino desarrollado y explicado por [LittleBots](https://www.instructables.com/member/LittleBots/) en codigo libre, que esta bastante bien explicado tanto el diseño de las piezas como el montaje del mismo. 
