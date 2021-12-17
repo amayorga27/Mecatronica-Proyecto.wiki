@@ -51,7 +51,7 @@ Hemos creado piezas pequeñas para probar que más tarde se incorporaran al robo
 
 o un mejor soporte para la corona del servo.
 
-[!](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Soporte-servo.png)
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Soporte-servo.png)
 
 
 
