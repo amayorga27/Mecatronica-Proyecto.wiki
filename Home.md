@@ -42,7 +42,7 @@ En cuanto a las piezas 3D que utilizaremos para fabricar nuestro robot, hemos pa
 - [x] [Hombro de la pata izquierda](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Stl/Upper_Leg_Left.stl)
 - [x] [Hombro de la pata derecha](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Stl/Upper_Leg_Right.stl)
 - [x] [Caparazón](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Stl/Shell.stl)
-- [x] [Rueda loca trasera] (ttps://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Stl/4_cut_marble_whee.stl)
+- [x] [Rueda loca trasera](ttps://github.com/amayorga27/Mecatronica-Proyecto/blob/main/models/Stl/4_cut_marble_whee.stl)
 
 Hemos creado piezas pequeñas para probar que más tarde se incorporaran al robot completo, como por ejemplo una rueda loca con una canica
 
