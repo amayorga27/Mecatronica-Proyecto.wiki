@@ -25,7 +25,7 @@ Para comenzar expondremos los elementos que necistaremos para realizar este robo
 - [x] 4 Micro Servos
 - [x] Piezas impresas en 3D (Más adelante se explicarán con detalle)
 - [x] Placa controladora (En principio usaremos arduino)
-- [ ] Sensor Ultra Sonidos
+- [x] Sensor Ultra Sonidos
 - [x] Más sensores (opcional)
 
 <p align="center">
