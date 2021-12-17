@@ -51,9 +51,9 @@ Hemos creado piezas pequeñas para probar que más tarde se incorporaran al robo
 
 o un mejor soporte para la corona del servo.
 
-[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Soporte-servo.png = 250x250]
+[[https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Soporte-servo.png|alt=octocat|width=100]
 
-[[Docs/images/Soporte-servo.png|ALT TEXT]]
+
 
 Finalmente uniendo la rueda de la canica mejorada con la base del robot limpia para que quepan todos los componentes conseguimos la base final:
 
