@@ -37,7 +37,7 @@ Para comenzar expondremos los elementos que necistaremos para realizar este robo
 
 En cuanto a las piezas 3D que utilizaremos para fabricar nuestro robot, hemos partido de las piezas que nos proporciona [LittleBots](https://www.instructables.com/Critter-3D-Printed-Crawling-Arduino-Robot/) y en el caso que hiciese falta se modificarían. Las piezas de las que consta este robot son las siguientes:
 
-- [x] [Base del robot](models/Stl/Base.stl)
+- [x] [Base del robot](../models/Stl/Base.stl)
 - [x] [Punta de la patas](models/Stl/Foreleg.stl) (igual para ambas patas)
 - [x] [Hombro de la pata izquierda](models/Stl/Upper_Leg_Left.stl)
 - [x] [Hombro de la pata derecha](models/Stl/Upper_Leg_Right.stl)
