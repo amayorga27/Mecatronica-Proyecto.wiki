@@ -57,8 +57,8 @@ o un mejor soporte para la corona del servo.
 
 Finalmente uniendo la rueda de la canica mejorada con la base del robot limpia para que quepan todos los componentes conseguimos la base final:
 
-![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_modificada.png)
 
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_modificada.png" width="500" height="500">
 
 Tras imprimir esta version nos encontramos con que la rueda loca no se mueve tan bien como debería por la presion que ejerce la base, por lo que creamos una nueva version con dos cortes para hacer esta rueda más "flexible"
 
