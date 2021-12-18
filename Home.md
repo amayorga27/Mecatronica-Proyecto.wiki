@@ -29,7 +29,7 @@ Para comenzar expondremos los elementos que necistaremos para realizar este robo
 - [x] Más sensores (opcional)
 
 <p align="center">
-<img src="/Doc/images/piezas.jpg" alt="Generic version"></a>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/piezas.jpg" alt="Generic version"></a>
 </p>
 
 ---
