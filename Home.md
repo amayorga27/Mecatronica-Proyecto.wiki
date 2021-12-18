@@ -18,7 +18,7 @@ Por otro lado tambien esta pensado para controlarlo por bluetooth desde el movil
 </table>
 
 ---
-## ELEMENTOS
+## Elementos
 
 Para comenzar expondremos los elementos que necistaremos para realizar este robot:
 
@@ -33,7 +33,7 @@ Para comenzar expondremos los elementos que necistaremos para realizar este robo
 </p>
 
 ---
-## SENSORES ADICIONALES
+## Sensores Adicionales
 
 En cuanto a los sensores extras que hemos añadido al robot para extender sus capacidades han sido un [buzzer](https://www.arduino.cc/reference/en/libraries/buzzer/) y un sensor [infrarrojo](https://www.arduino.cc/reference/en/libraries/infrared/).
 
