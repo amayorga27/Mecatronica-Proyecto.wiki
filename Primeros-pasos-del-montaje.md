@@ -35,5 +35,5 @@ Una vez hecho todo esto, finalmente podemos unir la pata a la base, por lo que p
 </table>
 
 <p align="center">
-  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_patas.gif" width="200" />
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_patas.jpeg" width="200" />
 </p>
