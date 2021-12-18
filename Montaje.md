@@ -41,7 +41,7 @@ Una vez hecho todo esto, finalmente podemos unir la pata a la base, por lo que p
 </p>
 
 ---
-## CALIBRACIÓN
+## Calibración
 
 Como ya hemos dicho, llegados a este punto lo que tenemos que hacer es calibrar los micro servos. Esto se debe a que puede darse el caso de que por ejemplo tu montes el servo en una posición que tu quieres que sea su inicial (0º típicamente), pero a lo mejor el servo ya estaba puesto en sus 100º por ejemplo, por lo que el robot en ese caso sólo tendría un rango de trabajo de 80º (180-100).
 Para ello el primer paso fue mandar a todos los servos la posición de 0º para asegurarnos que estaban en su posición inicial. Otra cosa a tener en cuenta fue saber en qué sentido giraban de manera positiva ya que por la distribución del robot, las patas son opuestas, es decir, estan como en modo espejo.
@@ -69,3 +69,27 @@ De manera que repitiendo este comportamiento podemos hacer que nuestro robot ava
 <p align="center">
   <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/Comportamiento_avance.gif" width="200" />
 </p>
+
+Una vez hecho esto, implementamos más comportamientos que dependiesen solo de los motores como los bailes que se pueden encontrar como funciones en el código principal del [comportamiento](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Code/comportamientos/comportamientos.ino).
+---
+
+## Añadir sensores
+
+Llegados a este punto, el siguiente paso era jugar con más sensores. Para ello comenzamos probando los sensores que llamamos "sensores extra" en la presentación inicial del proyecto. Para probarlos simplemente nos creamos un código de prueba para el [infrarrojos](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Code/IR/IR.ino).
+
+Una vez probado probamos a juntarlo con el código principal y realizar el cambio de comportamiento con este.
+En un primer instante pensamos realizar este cambio de comportamientos por [interrupciones de arduino](https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/), aunque preferimos dejarlo para más adelante y todavía no lo hemos desarrollado así.
+
+Una vez funcionaba este cambio de comportamientos, decidimos probar a hacer sonar el buzzer.
+La idea principal de este era hacer que el robot sonase de una manera graciosa. Para ello nos basamos en la idea del famoso robot [R2D2]() del universo cinematográfico de Star Wars. Dicho esto realizamos el código de prueba del [buzzer](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Code/BUZZ/BUZZ.ino) basándonos en un código que encontramos [aquí](https://www.instructables.com/R2D2-Sound-Generator/)
+
+
+Llegados a este punto ya teníamos un robot capaz de andar y realizar distintos comportamientos con una manera sencilla y cómoda para cambiar entre estos comportamientos.
+
+
+El siguiente y último paso en cuanto a sensores era implementar el código del sensor [ultrasonidos](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Code/US/US.ino). Con este sensor ya hemos trabajado más veces y es bastante sencillo de trabajar, de modo que lo utilizamos para implementar un comportamiento "choca-gira" para evitar obstáculos cuando el robot andase y otro comportamiento más, y es que se nos ocurrió que cuando el robot se encontrase bailando, si alguien se ponía delante suyo, este pararía el baile, se enfadaría y continuaría con su baile.
+Esta idea fue inspirada en el comportamiento aparentemente inteligente y con sentimientos que tiene el robot [vector](https://www.digitaldreamlabs.com/pages/meet-vector), que en ocasiones es capaz de aparentar sentimientos como enfado, decepción o alegría.
+
+---
+
+## Montaje de carcasa
