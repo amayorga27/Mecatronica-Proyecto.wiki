@@ -1,3 +1,5 @@
+## Primeros pasos del montaje
+
 Para comenzar con el montaje, primero nos imprimimos las dos partes de una pata, en este caso imprimimos la derecha.
 Una vez impresas las dos partes de la pata probamos a juntarlas con el micro servo. Sorprendentemente entro perfectamente, ya que el diseño que habian hecho en [LittleBots](https://www.instructables.com/Critter-3D-Printed-Crawling-Arduino-Robot/) funcionaba perfectamente (más adelante veremos que tuvimos que modificar una parte).
 
