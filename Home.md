@@ -1,8 +1,9 @@
-# Mecatronica-Proyecto
-En este repositorio iremos desarrollando nuestro proyecto de la asignatura de Mecatrónica sobre la creación de un robot.
-El Robot que hemos decidido realizar para este proyecto lo hemos encontrado [aquí](https://www.instructables.com/Critter-3D-Printed-Crawling-Arduino-Robot/).
-Este es un proyecto basado en arduino desarrollado y explicado por [LittleBots](https://www.instructables.com/member/LittleBots/) en codigo libre, que esta bastante bien explicado tanto el diseño de las piezas como el montaje del mismo. 
-Por otro lado tambien esta pensado para controlarlo por bluetooth desde el movil, pero nosotros en principio no lo controlaremos de esa forma.
+# Crawll-e
+
+El Robot en el que hemos decidido basarnos para este proyecto lo hemos encontrado [aquí](https://www.instructables.com/Critter-3D-Printed-Crawling-Arduino-Robot/).
+Este es un proyecto basado en arduino desarrollado y explicado por [LittleBots](https://www.instructables.com/member/LittleBots/). La página principal hasta el momento de esta última edición está caída y hemos realizado el proyecto sin tener acceso a ella. Lo único que hemos cogido de este proyecto han sido los modelos 3D que los hemos encontrado aquí 
+[//] FALTA ENLAZAR LA PAGINA WEB DE DONDE HEMOS SACADO LOS FICHEROS DE LOS MODELOS 3D
+Por otro lado el proyecto original también esta pensado para controlarlo por bluetooth desde el móvil, pero nosotros aunque nos lo llegamos a plantear, no llegamos a hacerlo de esa forma.
 
 <table>
 <tbody>
@@ -20,7 +21,7 @@ Por otro lado tambien esta pensado para controlarlo por bluetooth desde el movil
 ---
 ## Elementos
 
-Para comenzar expondremos los elementos que necistaremos para realizar este robot:
+Para comenzar expondremos los elementos que necesitaremos para realizar este robot:
 
 - [x] 4 Micro Servos
 - [x] Piezas impresas en 3D (Más adelante se explicarán con detalle)
