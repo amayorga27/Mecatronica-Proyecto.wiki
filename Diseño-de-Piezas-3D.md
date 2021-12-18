@@ -1,4 +1,3 @@
-## PIEZAS 3D
 
 En cuanto a las piezas 3D que utilizaremos para fabricar nuestro robot, hemos partido de las piezas que nos proporciona [LittleBots](https://www.instructables.com/Critter-3D-Printed-Crawling-Arduino-Robot/) y en el caso que hiciese falta se modificarían. Las piezas de las que consta este robot son las siguientes:
 
