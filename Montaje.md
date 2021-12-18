@@ -66,6 +66,9 @@ Llegados a este punto simplemente consistía en comandar los movimientos necesar
 De manera que repitiendo este comportamiento podemos hacer que nuestro robot avance, y es lo que hicimos en este sencillo código [walk.ino](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Code/Walk/Walk.ino)
 
 
+<p align="center">
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/Comportamiento_avance.gif" width="200" />
+</p>
 
 Una vez hecho esto, implementamos más comportamientos que dependiesen solo de los motores como los bailes que se pueden encontrar como funciones en el código principal del [comportamiento](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Code/comportamientos/comportamientos.ino).
 ---
