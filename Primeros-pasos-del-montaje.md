@@ -3,6 +3,8 @@ Una vez impresas las dos partes de la pata probamos a juntarlas con el micro ser
 
 Una vez teníamos la primera pata unida, procedimos a intentar moverla con nuestra placa Arduino.
 En este paso tuvimos algunos problemas, pero finalmente pudimos controlar el movimiento de la pata con un botón.
+
+
 <p align="center">
   <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.gif" width="200" />
 </p>
@@ -19,3 +21,19 @@ Otra opción habria sido poner un poco de silicona caliente para sellar la unió
 Una vez hecho todo esto, finalmente podemos unir la pata a la base, por lo que procedimos a imprimir la segunda pata y montarla también. Llegados a este punto, tenemos la base del robot con las dos patas en teoría funcionales. El siguiente paso es calibrar los micro servos para que funcionen en el rango que necesitan, ya que son micro servos de 180º.
 
 
+<table>
+<tbody>
+<tr>
+<td>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_mas_pata.jpeg" alt="Generic version" width="400"></a>
+</td>
+<td>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_una_pata.jpeg" alt="Generic version" width="400"></a>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_patas.gif" width="200" />
+</p>
