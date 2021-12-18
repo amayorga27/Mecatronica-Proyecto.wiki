@@ -28,12 +28,12 @@ Una vez hecho todo esto, finalmente podemos unir la pata a la base, por lo que p
 <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_mas_pata.jpeg" alt="Generic version" width="400"></a>
 </td>
 <td>
-<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_una_pata.jpeg" alt="Generic version" width="400"></a>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_patas.jpeg" alt="Generic version" width="400"></a>
 </td>
 </tr>
 </tbody>
 </table>
 
 <p align="center">
-  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_patas.jpeg" width="500" />
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_una_pata.jpeg" width="400" />
 </p>
