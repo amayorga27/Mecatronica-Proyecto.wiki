@@ -11,7 +11,7 @@ Por otro lado tambien esta pensado para controlarlo por bluetooth desde el movil
 <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Critter.png" alt="Generic version" width="400"></a>
 </td>
 <td>
-<img src="/Doc/images/Logo.jpeg" alt="Generic version" width="400"></a>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Logo.jpeg" alt="Generic version" width="400"></a>
 </td>
 </tr>
 </tbody>
