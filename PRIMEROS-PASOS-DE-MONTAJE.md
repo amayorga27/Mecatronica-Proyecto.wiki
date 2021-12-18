@@ -17,3 +17,5 @@ Otra opción habria sido poner un poco de silicona caliente para sellar la unió
 
 
 Una vez hecho todo esto, finalmente podemos unir la pata a la base, por lo que procedimos a imprimir la segunda pata y montarla también. Llegados a este punto, tenemos la base del robot con las dos patas en teoría funcionales. El siguiente paso es calibrar los micro servos para que funcionen en el rango que necesitan, ya que son micro servos de 180º.
+
+
