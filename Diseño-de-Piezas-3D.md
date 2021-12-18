@@ -32,3 +32,8 @@ Obteniendo:
 
 ![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_final.png)
 
+Finalmente, otra de las modificaciones que tuvimos que hacer para que el servo encajara bien en la pieza de los brazos superiores fue profundizar un poco el hueco que tenian para que la corona del servo encajara bien con este una vez se intentase montar a la base principal del robot.
+
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Modificacion-brazo.png)
+
+
