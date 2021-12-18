@@ -4,7 +4,7 @@ Una vez impresas las dos partes de la pata probamos a juntarlas con el micro ser
 Una vez teníamos la primera pata unida, procedimos a intentar moverla con nuestra placa Arduino.
 En este paso tuvimos algunos problemas, pero finalmente pudimos controlar el movimiento de la pata con un botón.
 
-<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.gif" height="40" />
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.gif" width="40"  />
 
 ---
 
