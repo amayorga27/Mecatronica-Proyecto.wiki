@@ -2,7 +2,7 @@
 
 El Robot en el que hemos decidido basarnos para este proyecto lo hemos encontrado [aquí](https://www.instructables.com/Critter-3D-Printed-Crawling-Arduino-Robot/).
 Este es un proyecto basado en arduino desarrollado y explicado por [LittleBots](https://www.instructables.com/member/LittleBots/). La página principal hasta el momento de esta última edición está caída y hemos realizado el proyecto sin tener acceso a ella. Lo único que hemos cogido de este proyecto han sido los modelos 3D que los hemos encontrado aquí 
-[//] FALTA ENLAZAR LA PAGINA WEB DE DONDE HEMOS SACADO LOS FICHEROS DE LOS MODELOS 3D
+[comment]: FALTA ENLAZAR LA PAGINA WEB DE DONDE HEMOS SACADO LOS FICHEROS DE LOS MODELOS 3D
 Por otro lado el proyecto original también esta pensado para controlarlo por bluetooth desde el móvil, pero nosotros aunque nos lo llegamos a plantear, no llegamos a hacerlo de esa forma.
 
 <table>
