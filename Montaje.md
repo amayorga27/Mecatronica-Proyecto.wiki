@@ -94,3 +94,18 @@ Esta idea fue inspirada en el comportamiento aparentemente inteligente y con sen
 ---
 
 ## Montaje de carcasa
+
+
+
+<table>
+<tbody>
+<tr>
+<td>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/montaje_carcasa.jpeg" alt="Generic version" width="400"></a>
+</td>
+<td>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/carcasa_montada.jpeg" alt="Generic version" width="400"></a>
+</td>
+</tr>
+</tbody>
+</table>
