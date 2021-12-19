@@ -19,7 +19,7 @@ o un mejor soporte para la corona del servo.
 
 
 
-Finalmente uniendo la rueda de la canica mejorada con la base del robot limpia para que quepan todos los componentes conseguimos la base final:
+También hemos unido la rueda de la canica mejorada con la base del robot limpia para que quepan todos los componentes conseguimos la base final:
 
 
 <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_modificada.png" width="500" height="500">
@@ -32,8 +32,11 @@ Obteniendo:
 
 ![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Base_final.png)
 
-Finalmente, otra de las modificaciones que tuvimos que hacer para que el servo encajara bien en la pieza de los brazos superiores fue profundizar un poco el hueco que tenian para que la corona del servo encajara bien con este una vez se intentase montar a la base principal del robot.
+Otra de las modificaciones que tuvimos que hacer para que el servo encajara bien en la pieza de los brazos superiores fue profundizar un poco el hueco que tenian para que la corona del servo encajara bien con este una vez se intentase montar a la base principal del robot.
 
 ![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Modificacion-brazo.png)
 
+Finalmente adaptamos el caparazon de carwlee para poder usar el sensor de infrarojos nos queda lo siguiente:
 
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Camarazon-modificado1.png)
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Camarazon-modificado2.png)
