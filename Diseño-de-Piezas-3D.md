@@ -40,6 +40,6 @@ Finalmente adaptamos el caparazon de carwlee para poder usar el sensor de infrar
 
 ![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Caparazon_modificado1.png)
 
-y 
 
-![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Camarazon_modificado2.png)
+
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Caparazon_modificado2.png)
