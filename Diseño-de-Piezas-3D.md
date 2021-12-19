@@ -38,5 +38,5 @@ Otra de las modificaciones que tuvimos que hacer para que el servo encajara bien
 
 Finalmente adaptamos el caparazon de carwlee para poder usar el sensor de infrarojos nos queda lo siguiente:
 
-![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Camarazon-modificado1.png)
-![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Camarazon-modificado2.png)
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Caparazon_modificado1.png)
+![](https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Camarazon_modificado2.png)
