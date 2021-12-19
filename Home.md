@@ -5,6 +5,9 @@ Este es un proyecto basado en arduino desarrollado y explicado por [LittleBots](
 
 Por otro lado el proyecto original también esta pensado para controlarlo por bluetooth desde el móvil, pero nosotros aunque nos lo llegamos a plantear, no llegamos a hacerlo de esa forma.
 
+
+Hemos decidido bautizar a este robot con el nombre de "Crawll-e" como referencia a su capacidad motriz de arrastrase (crawl en inglés) y all conocido robot de la película de de Pixar [WALL-•E](https://es.wikipedia.org/wiki/WALL%C2%B7E)
+
 <table>
 <tbody>
 <tr>
@@ -19,6 +22,8 @@ Por otro lado el proyecto original también esta pensado para controlarlo por bl
 </table>
 
 ---
+
+
 ## Elementos
 
 Para comenzar expondremos los elementos que necesitaremos para realizar este robot:
@@ -34,6 +39,8 @@ Para comenzar expondremos los elementos que necesitaremos para realizar este rob
 </p>
 
 ---
+
+
 ## Sensores Adicionales
 
 En cuanto a los sensores extras que hemos añadido al robot para extender sus capacidades han sido un [buzzer](https://www.arduino.cc/reference/en/libraries/buzzer/) y un sensor [infrarrojo](https://www.arduino.cc/reference/en/libraries/infrared/).
@@ -58,12 +65,14 @@ En primera instancia nos planteamos hacerlo con un botón o incluso por comunica
 </table>
 
 ---
+
+
 ## Placa Controladora
 
 Para controlar el robot, pese a que en clase nos han proporcionado la placa [FPGA Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki), en un principio nos planteamos utilizar la misma placa que utilizaron en el proyecto original, pero dado que era muy especifica y cara y complicada de conseguir abandonamos inmediatamente esa opción y decidimos intentarlo con una placa [Arduino Uno](https://www.arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardUno) ya que teníamos una en casa.
 A medida que avanzaba el proyecto nos dimos cuenta que el volumen que ocupa la placa dentro del robot era demasiado grande y en términos de espacio iba a ser demasiado costoso sobre todo con los sensores nuevos que queríamos implementarle, de modo que decidimos utilizar un [Arduino Nano](https://www.arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardNano) con el que finalmente conseguimos cumplir los requisitos tanto de espacio como de cómputo que necesitábamos para el proyecto.
 
 <p align="center">
-<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/arduino_nano.png" alt="Generic version"></a>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/arduino_nano.png" alt="Generic version" width="400"></a>
 </p>
 
