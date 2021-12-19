@@ -6,7 +6,7 @@ Este es un proyecto basado en arduino desarrollado y explicado por [LittleBots](
 Por otro lado el proyecto original también esta pensado para controlarlo por bluetooth desde el móvil, pero nosotros aunque nos lo llegamos a plantear, no llegamos a hacerlo de esa forma.
 
 
-Hemos decidido bautizar a este robot con el nombre de "CRAWLL•E" como referencia a su capacidad motriz de arrastrase (crawl en inglés) y all conocido robot de la película de de Pixar [WALL•E](https://es.wikipedia.org/wiki/WALL%C2%B7E)
+Hemos decidido bautizar a este robot con el nombre de [Crawll-e](https://github.com/amayorga27/Mecatronica-Proyecto/wiki/Home) como referencia a su capacidad motriz de arrastrase (crawl en inglés) y all conocido robot de la película de de Pixar [Wall-e](https://es.wikipedia.org/wiki/WALL%C2%B7E)
 
 <table>
 <tbody>
