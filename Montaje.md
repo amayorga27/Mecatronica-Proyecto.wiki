@@ -95,6 +95,18 @@ Esta idea fue inspirada en el comportamiento aparentemente inteligente y con sen
 
 ## Montaje de carcasa
 
+Ya queda poco para terminar el montaje de nuestro robot. Para continuar tuvimos que pegar el sensor infrarrojo al soporte que añadimos en el techo del caparazón para que asomase por arriba. En este punto tuvimos dos problemas:
+
+1. El hueco superior no se llegó a imprimir, por lo que tuvimos que hacerlo nosotros utilizando un soldador para quemar el plástico y hacer el hueco a medida.
+2. La primera vez pegamos el sensor infrarrojo bastante bajo por lo que los bordes del caparazón interferían por lo que estaba constantemente detectando obstáculo.
+
+Una vez solucionados estos dos problemas quedaba un paso bastante complicado: el cableado.
+
+Como se puede apreciar levemente en la siguiente imagen, el cableado interno del robot es voluminoso, y antes de cerrarlo había que dejar todo bien cableado e intentar que ocupase el menor volumen posible ya que si no no cerraba la tapa.
+
+Dentro del robot hay aproximadamente unos 22 cables para los sensores más los auxiliares de alimentacion y los que vienen con los propios sensores. Esto mas los sensores internos, la protoboard y el arduino nano hace que pueda llegar a ser complicado el sellado del robot.
+
+No obstante fuimos capaces de hacerlo y gracias al sistema que tiene de agarre no hemos necesitado tornillos para este paso.
 
 
 <table>
