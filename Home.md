@@ -25,7 +25,7 @@ Para comenzar expondremos los elementos que necesitaremos para realizar este rob
 
 - [x] 4 Micro Servos
 - [x] Piezas impresas en 3D (Más adelante se explicarán con detalle)
-- [x] Placa controladora (En principio usaremos arduino)
+- [x] Placa controladora (En nuestro caso arduino nano)
 - [x] Sensor Ultra Sonidos
 - [x] Más sensores (opcional)
 
@@ -56,3 +56,14 @@ En primera instancia nos planteamos hacerlo con un botón o incluso por comunica
 </tr>
 </tbody>
 </table>
+
+---
+## Placa Controladora
+
+Para controlar el robot, pese a que en clase nos han proporcionado la placa [FPGA Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki), en un principio nos planteamos utilizar la misma placa que utilizaron en el proyecto original, pero dado que era muy especifica y cara y complicada de conseguir abandonamos inmediatamente esa opción y decidimos intentarlo con una placa [Arduino Uno](https://www.arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardUno) ya que teníamos una en casa.
+A medida que avanzaba el proyecto nos dimos cuenta que el volumen que ocupa la placa dentro del robot era demasiado grande y en términos de espacio iba a ser demasiado costoso sobre todo con los sensores nuevos que queríamos implementarle, de modo que decidimos utilizar un [Arduino Nano](https://www.arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardNano) con el que finalmente conseguimos cumplir los requisitos tanto de espacio como de cómputo que necesitábamos para el proyecto.
+
+<p align="center">
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/arduino_nano.png" alt="Generic version"></a>
+</p>
+
