@@ -22,7 +22,7 @@ En este paso tuvimos algunos problemas, pero finalmente pudimos controlar el mov
 
 
 <p align="center">
-  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.jpg" width="200" />
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.gif" width="200" />
 </p>
 
 ---
@@ -32,7 +32,7 @@ Y efectivamente nos encontramos con un leve fallo en el modelo. Lo que nos ocurr
 
 
 <p align="center">
-  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/motor2.gif" width="400" />
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/motor2.jpg" width="400" />
 </p>
 
 
@@ -57,7 +57,7 @@ Una vez hecho todo esto, finalmente podemos unir la pata a la base, por lo que p
 </table>
 
 <p align="center">
-  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_una_pata.jpeg" width="400" />
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/base_con_una_pata.jpg" width="400" />
 </p>
 
 ---
