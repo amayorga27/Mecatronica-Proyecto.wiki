@@ -7,6 +7,20 @@ Una vez teníamos la primera pata unida, procedimos a intentar moverla con nuest
 En este paso tuvimos algunos problemas, pero finalmente pudimos controlar el movimiento de la pata con un botón.
 
 
+<table>
+<tbody>
+<tr>
+<td>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/motor1.jpg" alt="Generic version" width="400"></a>
+</td>
+<td>
+<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/motor3.jpg" alt="Generic version" width="400"></a>
+</td>
+</tr>
+</tbody>
+</table>
+
+
 <p align="center">
   <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.gif" width="200" />
 </p>
@@ -15,6 +29,12 @@ En este paso tuvimos algunos problemas, pero finalmente pudimos controlar el mov
 
 Antes de imprimir la segunda pata, probaremos que funciona la parte de unión a la base, ya que si por lo que sea no encajan, habria que modificar el diseño y de este modo nos ahorramos hacer las dos patas dos veces.
 Y efectivamente nos encontramos con un leve fallo en el modelo. Lo que nos ocurrió es que el micro servo se nos quedaba un poco fuera del encajeque tiene, por lo que al intentar ponerle la corona al otro lado de la base para encajarlo todo, no engarzaban.
+
+
+<p align="center">
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/motor2.gif" width="400" />
+</p>
+
 
 Para solucionarlo simplemente hicimos el hueco para el micro servo en el hombro de la pata un poco más profundo. No obstante también nos encontramos con otros problemas para encajar las piezas, pero no tanto por el diseño de estas sino por la impersión, y es que en especial con el hueco para la corona del micro servo en la parte baja de la base, no salieron del todo bien y tuvimos que lijar y moldear un poco la pieza para que entrase.
 Otra opción habria sido poner un poco de silicona caliente para sellar la unión, pero como todavía estamos haciendo pruebas puede que tengamos que quitarlos.
