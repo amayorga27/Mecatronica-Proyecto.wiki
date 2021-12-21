@@ -22,7 +22,7 @@ En este paso tuvimos algunos problemas, pero finalmente pudimos controlar el mov
 
 
 <p align="center">
-  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.gif" width="200" />
+  <img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/videos/movimiento_pata.jpg" width="200" />
 </p>
 
 ---
